@@ -137,15 +137,11 @@ A website showcasing my development journey, skills and projects.
 
 ---
 
-## 🐍 Contribution Snake
+## 🏙️ My 3D Contribution City
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HummadIqbal/HummadIqbal/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HummadIqbal/HummadIqbal/output/github-contribution-grid-snake.svg"/>
-  <img width="100%" src="https://raw.githubusercontent.com/HummadIqbal/HummadIqbal/output/github-contribution-grid-snake.svg" alt="Snake eating my contribution graph"/>
-</picture>
+<img width="100%" src="https://raw.githubusercontent.com/HummadIqbal/HummadIqbal/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D view of my GitHub contributions"/>
 
 </div>
 
