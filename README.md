@@ -129,9 +129,9 @@ A website showcasing my development journey, skills and projects.
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=HummadIqbal&theme=tokyonight" alt="GitHub stats"/>
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=HummadIqbal&theme=tokyonight" alt="Repositories per language"/>
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=HummadIqbal&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=HummadIqbal&theme=tokyonight" alt="Most committed languages"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=HummadIqbal&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=HummadIqbal&theme=tokyonight&utcOffset=5.5" alt="Most productive time"/>
 
 </div>
 
@@ -151,7 +151,7 @@ A website showcasing my development journey, skills and projects.
 
 ```mermaid
 flowchart LR
-    A[C++ Mastery] --> B[DSA and Problem Solving] --> C[JavaScript] --> D[Backend] --> E[Full-Stack Apps] --> F[AI / ML]
+    A[C++ Mastery] --> B[DSA] --> C[JavaScript] --> D[Backend] --> E[Full-Stack Apps] --> F[AI / ML]
 ```
 
 <details>
