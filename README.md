@@ -196,3 +196,12 @@ A personal website showcasing my development journey, skills and projects.
 **Thanks for visiting my profile! ⭐**
 
 </div>
+
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/HummadIqbal/HummadIqbal/output/github-contribution-grid-snake-dark.svg"
+    width="100%"
+    alt="GitHub Contribution Snake"
+  />
+</div>
+
