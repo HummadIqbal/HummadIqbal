@@ -1,20 +1,16 @@
-<!-- ====================================================== -->
-<!--              HUMMAD IQBAL - GITHUB PROFILE             -->
-<!--                    TOKYO NIGHT THEME                    -->
-<!-- ====================================================== -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:161B33,50:242B55,100:7AA2F7&text=HUMMAD%20IQBAL&fontSize=55&fontColor=C0CAF5&animation=fadeIn&fontAlignY=50&desc=ASPIRING%20SOFTWARE%20ENGINEER&descSize=16&descAlignY=70&descColor=BB9AF7" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:161B33,50:242B55,100:7AA2F7&text=HUMMAD%20IQBAL&fontSize=55&fontColor=C0CAF5&animation=fadeIn&fontAlignY=50&desc=ASPIRING%20SOFTWARE%20ENGINEER&descSize=16&descAlignY=70&descColor=BB9AF7" width="100%" alt="Hummad Iqbal, Aspiring Software Engineer"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;C%2B%2B+%7C+DSA+%7C+Web+Development;Learning+Today%2C+Building+Tomorrow;Consistency+Over+Perfection" alt="Typing intro"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;C%2B%2B+%7C+DSA+%7C+Web+Development;Learning+Today%2C+Building+Tomorrow;Consistency+Over+Perfection" />
+[![Followers](https://img.shields.io/github/followers/HummadIqbal?style=for-the-badge&logo=github&color=7AA2F7&labelColor=181825)](https://github.com/HummadIqbal?tab=followers)
+[![Stars](https://img.shields.io/github/stars/HummadIqbal?style=for-the-badge&logo=starship&color=BB9AF7&labelColor=181825)](https://github.com/HummadIqbal?tab=repositories)
+![Profile Views](https://komarev.com/ghpvc/?username=HummadIqbal&style=for-the-badge&color=7DCFFF&label=PROFILE+VIEWS)
 
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-181825?style=for-the-badge&logo=github&logoColor=C0CAF5)](https://github.com/HummadIqbal)
-[![Profile Views](https://komarev.com/ghpvc/?username=HummadIqbal&style=for-the-badge&color=7AA2F7&label=PROFILE+VIEWS)](https://github.com/HummadIqbal)
+**[About](#-about-me)** &nbsp;•&nbsp; **[Stack](#-tech-stack)** &nbsp;•&nbsp; **[Projects](#-featured-projects)** &nbsp;•&nbsp; **[Stats](#-github-analytics)** &nbsp;•&nbsp; **[Roadmap](#-2027-developer-roadmap)**
 
 </div>
 
@@ -24,51 +20,48 @@
 
 ```cpp
 #include <iostream>
-using namespace std;
+#include <string>
+#include <vector>
+
+struct Developer {
+    std::string name = "Hummad Iqbal";
+    std::string role = "Aspiring Software Engineer";
+    std::string year = "Second-year student";
+    std::vector<std::string> focus = {"C++", "DSA", "Web Development", "AI"};
+    std::string goal = "Building impactful technology";
+
+    void greet() const {
+        std::cout << "Hello, World! Welcome to my GitHub profile.\n";
+    }
+};
 
 int main() {
+    Developer me;
+    me.greet();
 
-    string name = "Hummad Iqbal";
-    string role = "Aspiring Software Engineer";
-    string focus = "C++ | DSA | Web Development";
-    string goal = "Building impactful technology";
-
-    cout << "Hello, World!" << endl;
-    cout << "Welcome to my GitHub profile!" << endl;
-
-    return 0;
+    while (true) {
+        // Learn -> Build -> Break -> Fix -> Repeat
+    }
 }
 ```
 
-- 🎓 Second-year student passionate about technology.
-- 💻 Currently strengthening my C++ and problem-solving skills.
-- 🌐 Exploring modern Web Development.
-- 🤖 Working on AI-powered projects.
-- 🚀 Building projects that solve real-world problems.
-- 🎯 Focused on becoming a professional Software Engineer.
-- 🤝 Interested in open-source contributions and hackathons.
+| 🔭 Building | 🌱 Learning | 🤝 Open to |
+|:---:|:---:|:---:|
+| AI-powered projects | C++, DSA, Web Development | Open source & hackathons |
 
 ---
 
 ## ⚡ Tech Stack
 
-### Programming Languages
+<div align="center">
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=cpp,c,js,python&theme=dark"/>
-</p>
+| Area | Tools |
+|:---|:---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=cpp,c,js,python&theme=dark" alt="C++, C, JavaScript, Python"/> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML, CSS, JavaScript"/> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel&theme=dark" alt="Git, GitHub, VS Code, Figma, Vercel"/> |
 
-### Frontend Development
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
-</p>
-
-### Tools & Technologies
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel&theme=dark"/>
-</p>
+</div>
 
 ---
 
@@ -76,51 +69,50 @@ int main() {
 
 <table>
 <tr>
-<td width="50%">
-
-### 🎵 Supreme Player
-
-A modern web-based music player with interactive controls and a clean user interface.
-
-**Technologies:** HTML, CSS, JavaScript
-
-[View Repository](https://github.com/HummadIqbal)
-
-</td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🎓 SkillBridge
 
-An AI-powered learning and career development platform designed to help people develop skills and explore career opportunities.
+An AI-powered learning and career development platform that helps people build skills and explore career opportunities.
 
-**Technologies:** Web Development, AI
+`Web Development` `AI`
 
-[View Repository](https://github.com/HummadIqbal)
+[**View Repository →**](https://github.com/HummadIqbal/SkillBridge)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎵 Supreme Player
+
+A web-based music player with interactive controls and a clean interface.
+
+`HTML` `CSS` `JavaScript`
+
+[**Browse Repositories →**](https://github.com/HummadIqbal?tab=repositories)
 
 </td>
 </tr>
-
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 💻 C++ Practice
 
-A collection of C++ programs covering programming fundamentals, logic building and problem-solving.
+Programs covering fundamentals, logic building and problem-solving.
 
-**Technologies:** C++
+`C++`
 
-[View Repository](https://github.com/HummadIqbal)
+[**Browse Repositories →**](https://github.com/HummadIqbal?tab=repositories)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🌐 Personal Portfolio
 
-A personal website showcasing my development journey, skills and projects.
+A website showcasing my development journey, skills and projects.
 
-**Technologies:** HTML, CSS, JavaScript
+`HTML` `CSS` `JavaScript`
 
-[View GitHub](https://github.com/HummadIqbal)
+[**Browse Repositories →**](https://github.com/HummadIqbal?tab=repositories)
 
 </td>
 </tr>
@@ -132,23 +124,28 @@ A personal website showcasing my development journey, skills and projects.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=HummadIqbal&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HummadIqbal&theme=tokyonight" alt="Profile summary"/>
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=HummadIqbal&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=HummadIqbal&theme=tokyonight" alt="GitHub stats"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=HummadIqbal&theme=tokyonight" alt="Repositories per language"/>
 
-<br/><br/>
+<img width="70%" src="https://streak-stats.demolab.com/?user=HummadIqbal&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
 
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HummadIqbal&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=HummadIqbal&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph"/>
 
 </div>
 
 ---
 
-## 🐍 Contribution Activity
+## 🐍 Contribution Snake
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HummadIqbal/HummadIqbal/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HummadIqbal/HummadIqbal/output/github-contribution-grid-snake.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/HummadIqbal/HummadIqbal/output/github-contribution-grid-snake.svg" alt="Snake eating my contribution graph"/>
+</picture>
 
 </div>
 
@@ -156,52 +153,40 @@ A personal website showcasing my development journey, skills and projects.
 
 ## 🎯 2027 Developer Roadmap
 
-- [ ] Master C++ programming.
-- [ ] Strengthen Data Structures & Algorithms.
-- [ ] Solve more coding problems.
-- [ ] Become proficient in JavaScript.
-- [ ] Learn Backend Development.
-- [ ] Explore AI and Machine Learning.
-- [ ] Build and deploy full-stack applications.
-- [ ] Contribute to Open Source.
-- [ ] Participate in hackathons.
-- [ ] Build impactful real-world projects.
+```mermaid
+flowchart LR
+    A[C++ Mastery] --> B[DSA and Problem Solving] --> C[JavaScript] --> D[Backend] --> E[Full-Stack Apps] --> F[AI / ML]
+```
+
+<details>
+<summary><b>📋 Full checklist</b></summary>
+<br/>
+
+- [ ] Master C++ programming
+- [ ] Strengthen Data Structures & Algorithms
+- [ ] Solve more coding problems
+- [ ] Become proficient in JavaScript
+- [ ] Learn Backend Development
+- [ ] Explore AI and Machine Learning
+- [ ] Build and deploy full-stack applications
+- [ ] Contribute to Open Source
+- [ ] Participate in hackathons
+- [ ] Build impactful real-world projects
+
+</details>
 
 ---
 
-## 💡 My Developer Philosophy
-
 <div align="center">
 
-### "Great things are built one commit at a time."
+### 💡 "Great things are built one commit at a time."
 
 **Learn. Build. Break. Fix. Repeat.**
 
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://github.com/HummadIqbal">
-<img src="https://img.shields.io/badge/GitHub-181825?style=for-the-badge&logo=github&logoColor=C0CAF5"/>
-</a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:161B33,50:242B55,100:7AA2F7&height=100&section=footer"/>
+[![Follow me on GitHub](https://img.shields.io/badge/Follow_me_on_GitHub-181825?style=for-the-badge&logo=github&logoColor=C0CAF5)](https://github.com/HummadIqbal)
 
 **Thanks for visiting my profile! ⭐**
 
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:161B33,50:242B55,100:7AA2F7&height=100&section=footer" width="100%" alt=""/>
 
-<div align="center">
-  <img
-    src="https://raw.githubusercontent.com/HummadIqbal/HummadIqbal/output/github-contribution-grid-snake-dark.svg"
-    width="100%"
-    alt="GitHub Contribution Snake"
-  />
 </div>
-
